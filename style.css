@@ -1,0 +1,288 @@
+:root {
+    --display-flex: flex;
+    --flex-direction-column: column;
+    --align-items-center: center;
+    --justify-content-center: center;
+    --justify-content-end: end;
+    --position: relative;
+    --width-85per: 85%;
+    --width-100per: 100%;
+    --width-90vw: 90vw;
+    --width-80dvw: 80dvw;
+    --height-40per: 40%;
+    --height-50per: 50%;
+    --height-90per: 90%;
+    --gap-2per: 2%;
+    --margin-right-1per: 1%;
+}
+
+html {
+    font-size: 15px;
+    display: flex;
+    justify-content: var(--justify-content-center);
+}
+
+*{
+    margin: 0;
+    z-index: 0;
+}
+
+.poppins-300 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: hsl(212, 6%, 44%);
+}
+
+.poppins-400 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hsl(212, 6%, 44%);
+}
+
+.poppins-600 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: hsl(234, 12%, 34%);
+}
+
+.container {
+    display: var(--display-flex);
+    flex-direction: var(--flex-direction-column);
+    align-items: var(--align-items-center);
+    width: var(--width-90vw);
+    height: auto;
+    margin-top: 5vh;
+}
+
+.cart {
+    display: var(--display-flex);
+    flex-direction: var(--flex-direction-column);
+    align-items: var(--align-items-center);
+    position: var(--position);
+    margin-bottom: 5vh;
+    width: var(--width-80dvw);
+    height: 50dvw;
+    box-shadow: 0 8px 15px hsla(212, 6%, 44%, 0.3);
+    border-radius: 5px;
+    overflow: hidden; 
+    box-sizing: border-box;
+}
+
+.top-line {
+    width: var(--width-100per);
+    height: 0.5dvh;
+}
+
+#top-line-Supervisor {
+    background-color: hsl(180, 62%, 55%);
+}
+
+#top-line-Team-Builder {
+    background-color: hsl(0, 78%, 62%);
+}
+
+#top-line-Karma {
+    background-color: hsl(34, 97%, 64%);
+}
+
+#top-line-Calculator {
+    background-color: hsl(212, 86%, 64%);
+}
+
+.div-for-svg {
+    display: var(--display-flex);
+    justify-content: var(--justify-content-end);
+    align-items: var(--align-items-center);
+    width: var(--width-85per);
+    height: var(--height-50per);
+}
+
+.div-for-svg svg {
+    width: 70px;
+    z-index: 1;
+}
+
+.div-for-text {
+    padding-top: 10%;
+    width: var(--width-85per);
+    height: var(--height-50per);
+}
+
+.div-for-top-description {
+    text-align: center;
+    position: var(--position);
+    width: var(--width-80dvw);
+    height: 50dvw;
+    margin-bottom: 4vh;
+}
+
+.div-for-top-description h2 {
+    margin: 1% 0 1% 0;
+}
+
+.div-for-top-description p {
+    margin: 7% 0 1vh 0;
+    font-size: 16px;
+}
+
+.cart p {
+    margin-top: 3%;
+}
+                                            /* --------------------------------Tablet1------------------------------ */
+@media (min-width: 39em) {
+    html {
+        align-items: center;
+    }
+
+    .container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: var(--gap-2per);
+    width: var(--width-90vw);
+    height: 90vh;
+}
+
+.div-for-top-description {
+    width: var(--width-100per);
+    height: var(--height-50per);
+    margin-bottom: 1%;
+    grid-column: span 4 / span 4;
+}
+
+.cart {
+    grid-row-start: 2;
+    width: var(--width-100per);
+    height: 80%;
+}
+
+.div-for-svg {
+    justify-content: var(--justify-content-center);
+    height: var(--height-40per);
+}
+
+}
+                                            /* --------------------------------Tablet2------------------------------ */
+@media (min-width: 39em) and (max-width: 60em){
+    .container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 1%;
+    row-gap: var(--gap-2per);
+    width: var(--width-90vw);
+    margin-top: 1vh;
+}
+
+.div-for-top-description {
+    width: var(--width-100per);
+    height: var(--height-50per);
+    margin-bottom: 0;
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+}
+
+.div-for-top-description p {
+    margin-top: 4%;
+}
+
+.cart {
+    grid-row-start: 3;
+    height: 25vh;
+    margin-bottom: 0;
+}
+
+#Karma {
+    grid-row-start: 4;
+}
+
+#Calculator {
+    grid-row-start: 4;
+}
+
+.div-for-svg {
+    justify-content: var(--justify-content-end);
+}
+
+.div-for-text {
+    padding-top: 5%;
+    width: var(--width-85per);
+    height: var(--height-50per);
+}
+
+}
+                                            /* --------------------------------Desktop1------------------------------ */
+@media (min-width: 60em){
+    .container {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: var(--gap-2per);
+    row-gap: 1%;
+    width: 70vw;
+    /* height: 90vh; */
+    margin-top: 1vh;
+}
+
+.div-for-top-description {
+    height: var(--height-90per);
+    margin-top: 8%;
+    margin-bottom: 3%;
+    grid-column: span 6 / span 6;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+.div-for-top-description p {
+    margin: 2% 0 0 30%;
+    width: 40%;
+}
+
+.cart {
+    height: var(--height-90per);
+    margin-bottom: 0;
+}
+
+#Supervisor {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 3;
+}
+
+#Team-Builder{
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+
+#Karma {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 4;
+}
+
+#Calculator {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 5;
+    grid-row-start: 3;
+}
+
+.div-for-svg {
+    justify-content: var(--justify-content-end);
+    position: var(--position);
+    width: var(--width-85per);
+    height: var(--height-40per);;
+    margin-right: var(--margin-right-1per);
+}
+
+.div-for-svg svg {
+    position: var(--position); 
+    margin-right: var(--margin-right-1per);
+}
+}   
